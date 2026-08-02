@@ -1,0 +1,38 @@
+# --- Allgemein ---
+.DS_Store
+*.log
+*.tmp
+.env
+config.local.*
+secrets.*
+
+# --- Python (software/) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# --- Node / Web-Interface ---
+node_modules/
+dist/
+build/
+.next/
+npm-debug.log*
+
+# --- C/C++ / Arduino / PlatformIO (firmware/) ---
+*.o
+*.elf
+*.hex
+*.bin
+.pio/
+.vscode/
+
+# --- CAD / Hardware ---
+*.bak
+*~
+
+# --- IDE ---
+.idea/
+*.iml
